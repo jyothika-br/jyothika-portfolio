@@ -62,7 +62,9 @@ export default function Hero({ onResumeClick }) {
               {PERSONAL_INFO.resumeUrl ? (
                 <a
                   href={PERSONAL_INFO.resumeUrl}
-                  download
+                  download="Jyothika_resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/75 px-5 py-3 text-sm font-semibold text-slate-100 transition-colors hover:border-cyan-400/50 hover:text-cyan-200"
                 >
                   <Download className="h-4 w-4" />

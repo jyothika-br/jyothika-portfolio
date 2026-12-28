@@ -19,8 +19,8 @@ export const PERSONAL_INFO = {
   linkedin: 'https://www.linkedin.com/in/jyothika-br-0031573ab/',
   // Place your photo inside /public/profile.jpg and update this to '/profile.jpg'
   profileImage: '',
-  // Place your resume inside /public/resume.pdf and update this to '/resume.pdf'
-  resumeUrl: '',
+  // Place your resume inside /public/Jyothika_resume.pdf and update this to '/Jyothika_resume.pdf'
+  resumeUrl: '/Jyothika_resume.pdf',
   // Optional: Add a real Formspree (or similar) endpoint to enable direct form submission.
   // While empty, the form validates input and provides honest email/copy actions instead of faking success.
   contactFormEndpoint: '',
